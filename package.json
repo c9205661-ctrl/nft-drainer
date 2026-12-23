@@ -1,0 +1,10 @@
+{
+  "name": "nft-drainer",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@ton/core": "^0.59.0",
+    "grammy": "^1.30.0"
+  }
+}
